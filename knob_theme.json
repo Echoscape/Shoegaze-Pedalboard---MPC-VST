@@ -1,0 +1,81 @@
+{
+ "knobs": {
+  "speck": {
+   "type": "ledring",
+   "colour": "ffb02e"
+  },
+  "prism": {
+   "type": "metal",
+   "cap": "aged",
+   "seed": 4
+  },
+  "violet": {
+   "type": "arc",
+   "colour": "ff5ad2"
+  },
+  "quark": {
+   "type": "ledring",
+   "colour": "3cdcff"
+  },
+  "oil": {
+   "type": "metal",
+   "cap": "rust",
+   "seed": 9
+  },
+  "sulk": {
+   "type": "skirt",
+   "pointer": "ff78b4"
+  },
+  "collapsar": {
+   "type": "arc",
+   "colour": "b064ff"
+  },
+  "eclipse": {
+   "type": "segment",
+   "colour": "eef2ff"
+  },
+  "rig": {
+   "type": "metal",
+   "cap": "brass"
+  },
+  "chrome": {
+   "type": "metal",
+   "cap": "chrome"
+  }
+ },
+ "pages": {
+  "SPECK": {
+   "knob": "speck"
+  },
+  "PRISM": {
+   "knob": "prism"
+  },
+  "VIOLET": {
+   "knob": "violet"
+  },
+  "QUARK": {
+   "knob": "quark"
+  },
+  "OIL": {
+   "knob": "oil"
+  },
+  "SULK": {
+   "knob": "sulk"
+  },
+  "COLLAPSR": {
+   "knob": "collapsar"
+  },
+  "ECLIPSE": {
+   "knob": "eclipse"
+  },
+  "RIG": {
+   "knob": "rig"
+  },
+  "*": {
+   "knob": "chrome"
+  }
+ },
+ "stomp": "ff8fd1",
+ "rocker": "ff8fd1",
+ "frames": 64
+}

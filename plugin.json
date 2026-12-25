@@ -1,0 +1,47 @@
+{
+  "name": "Shoegaze Board",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Eo6Z",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Shoegaze",
+  "knobs": [
+    {
+      "parameter": 42,
+      "label": "Bloom"
+    },
+    {
+      "parameter": 59,
+      "label": "Oil Mix"
+    },
+    {
+      "parameter": 81,
+      "label": "Star Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 79,
+      "label": "Decay"
+    },
+    {
+      "parameter": 55,
+      "label": "Feedback"
+    },
+    {
+      "parameter": 0,
+      "label": "Volume"
+    }
+  ],
+  "file32": "VST/shoegaze-board-arm32.so",
+  "file64": "VST/shoegaze-board-arm64.so",
+  "description": "Shoegaze Board: an eight-pedal shoegaze board for the MPC - multi-drive, chorale/fuzz/reverb, spectral resynth, modulated delay, looping mood box, ambient reverb, dual reverb and a tiny sequencer synth - plus a RIG page for your own NAM amp, cab IR and IR reverb, each on its own illustrated page. 29 presets.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}

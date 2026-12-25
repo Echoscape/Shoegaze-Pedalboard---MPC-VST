@@ -1,0 +1,1025 @@
+{
+ "kit": {
+  "theme": "mono",
+  "accent": "ffff8fd1"
+ },
+ "qlinkGroups": "rows",
+ "style": {
+  "background": "ff0e0c14",
+  "text": "fff7f2ff",
+  "muted": "ffd6cce4"
+ },
+ "pages": [
+  {
+   "name": "BOARD",
+   "background": "bg_board.png",
+   "controls": [
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    {
+     "param": "Speck On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Prism On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Violet On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Quark On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    {
+     "param": "Oil On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Sulk On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Collapsar On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Eclipse On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    }
+   ],
+   "art": [
+    {
+     "image": "mini_speck_top.png",
+     "x": 23,
+     "y": 20,
+     "w": 278,
+     "h": 166,
+     "param": "Speck On",
+     "frames": 2
+    },
+    {
+     "image": "mini_speck_fs.png",
+     "x": 23,
+     "y": 186,
+     "w": 278,
+     "h": 127,
+     "param": "Speck On",
+     "frames": 2
+    },
+    {
+     "image": "mini_prism_top.png",
+     "x": 343,
+     "y": 20,
+     "w": 278,
+     "h": 166,
+     "param": "Prism On",
+     "frames": 2
+    },
+    {
+     "image": "mini_prism_fs.png",
+     "x": 343,
+     "y": 186,
+     "w": 278,
+     "h": 127,
+     "param": "Prism On",
+     "frames": 2
+    },
+    {
+     "image": "mini_violet_top.png",
+     "x": 663,
+     "y": 20,
+     "w": 278,
+     "h": 166,
+     "param": "Violet On",
+     "frames": 2
+    },
+    {
+     "image": "mini_violet_fs.png",
+     "x": 663,
+     "y": 186,
+     "w": 278,
+     "h": 127,
+     "param": "Violet On",
+     "frames": 2
+    },
+    {
+     "image": "mini_quark_top.png",
+     "x": 983,
+     "y": 20,
+     "w": 278,
+     "h": 166,
+     "param": "Quark On",
+     "frames": 2
+    },
+    {
+     "image": "mini_quark_fs.png",
+     "x": 983,
+     "y": 186,
+     "w": 278,
+     "h": 127,
+     "param": "Quark On",
+     "frames": 2
+    },
+    {
+     "image": "mini_oil_top.png",
+     "x": 23,
+     "y": 321,
+     "w": 278,
+     "h": 166,
+     "param": "Oil On",
+     "frames": 2
+    },
+    {
+     "image": "mini_oil_fs.png",
+     "x": 23,
+     "y": 487,
+     "w": 278,
+     "h": 127,
+     "param": "Oil On",
+     "frames": 2
+    },
+    {
+     "image": "mini_sulk_top.png",
+     "x": 343,
+     "y": 321,
+     "w": 278,
+     "h": 166,
+     "param": "Sulk On",
+     "frames": 2
+    },
+    {
+     "image": "mini_sulk_fs.png",
+     "x": 343,
+     "y": 487,
+     "w": 278,
+     "h": 127,
+     "param": "Sulk On",
+     "frames": 2
+    },
+    {
+     "image": "mini_collapsr_top.png",
+     "x": 663,
+     "y": 321,
+     "w": 278,
+     "h": 166,
+     "param": "Collapsar On",
+     "frames": 2
+    },
+    {
+     "image": "mini_collapsr_fs.png",
+     "x": 663,
+     "y": 487,
+     "w": 278,
+     "h": 127,
+     "param": "Collapsar On",
+     "frames": 2
+    },
+    {
+     "image": "mini_eclipse_top.png",
+     "x": 983,
+     "y": 321,
+     "w": 278,
+     "h": 166,
+     "param": "Eclipse On",
+     "frames": 2
+    },
+    {
+     "image": "mini_eclipse_fs.png",
+     "x": 983,
+     "y": 487,
+     "w": 278,
+     "h": 127,
+     "param": "Eclipse On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "chrome",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "SPECK",
+   "background": "bg_speck.png",
+   "controls": [
+    {
+     "param": "Root",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Scale",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Octave",
+     "widget": "knob"
+    },
+    {
+     "param": "Pattern",
+     "widget": "knob"
+    },
+    {
+     "param": "Steps",
+     "widget": "knob"
+    },
+    {
+     "param": "Speck Rate",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Swing",
+     "widget": "knob"
+    },
+    {
+     "param": "Glide",
+     "widget": "knob"
+    },
+    {
+     "param": "Wave",
+     "widget": "knob"
+    },
+    {
+     "param": "Noise",
+     "widget": "knob"
+    },
+    {
+     "param": "Shape",
+     "widget": "knob"
+    },
+    {
+     "param": "Length",
+     "widget": "switch"
+    },
+    {
+     "param": "Speck On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Speck Level",
+     "widget": "knob"
+    },
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_speck.png",
+     "x": 655,
+     "y": 489,
+     "w": 614,
+     "h": 123,
+     "param": "Speck On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "speck",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "PRISM",
+   "background": "bg_prism.png",
+   "controls": [
+    {
+     "param": "Purple Gain",
+     "widget": "knob"
+    },
+    {
+     "param": "Purple Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Purple Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Deviate",
+     "widget": "knob"
+    },
+    {
+     "param": "Green Gain",
+     "widget": "knob"
+    },
+    {
+     "param": "Green Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Green Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Green Time",
+     "widget": "knob"
+    },
+    {
+     "param": "Blue Gain",
+     "widget": "knob"
+    },
+    {
+     "param": "Blue Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Blue Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Blue Time",
+     "widget": "knob"
+    },
+    {
+     "param": "Prism On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Green Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Blue Decay",
+     "widget": "knob"
+    },
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_prism.png",
+     "x": 975,
+     "y": 489,
+     "w": 294,
+     "h": 123,
+     "param": "Prism On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "prism",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "VIOLET",
+   "background": "bg_violet.png",
+   "controls": [
+    {
+     "param": "Chorale",
+     "widget": "knob"
+    },
+    {
+     "param": "Chorale Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Layer",
+     "widget": "knob"
+    },
+    {
+     "param": "Bloom",
+     "widget": "knob"
+    },
+    {
+     "param": "Fuzz",
+     "widget": "knob"
+    },
+    {
+     "param": "Fuzz On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Hollow",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    {
+     "param": "Violet On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    "empty",
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_violet.png",
+     "x": 18,
+     "y": 316,
+     "w": 1244,
+     "h": 168,
+     "param": "Violet On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "violet",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "QUARK",
+   "background": "bg_quark.png",
+   "controls": [
+    {
+     "param": "Atoms",
+     "widget": "knob"
+    },
+    {
+     "param": "Quark Speed",
+     "widget": "knob",
+     "visibleWhen": {
+      "param": "Quark Sync",
+      "choice": "Free"
+     }
+    },
+    {
+     "param": "Quark Sync",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Quark Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Blend",
+     "widget": "knob"
+    },
+    {
+     "param": "Quark Vol",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    {
+     "param": "Quark On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    "empty",
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_quark.png",
+     "x": 18,
+     "y": 316,
+     "w": 1244,
+     "h": 168,
+     "param": "Quark On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "quark",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "OIL",
+   "background": "bg_oil.png",
+   "controls": [
+    {
+     "param": "Oil Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Oil Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "Oil Time",
+     "widget": "knob",
+     "visibleWhen": {
+      "param": "Oil Sync",
+      "choice": "Free"
+     }
+    },
+    {
+     "param": "Oil Div",
+     "widget": "knob",
+     "overlay": "menu",
+     "visibleWhen": {
+      "param": "Oil Sync",
+      "choice": "Sync"
+     }
+    },
+    {
+     "param": "Feedback",
+     "widget": "knob"
+    },
+    {
+     "param": "Fluid",
+     "widget": "knob"
+    },
+    {
+     "param": "Oil Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Oil Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Oil Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Oil Hold",
+     "widget": "switch"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Oil On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    "empty",
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_oil.png",
+     "x": 655,
+     "y": 338,
+     "w": 614,
+     "h": 123,
+     "param": "Oil On",
+     "frames": 2
+    },
+    {
+     "image": "oil_sync_note.png",
+     "x": 663,
+     "y": 45,
+     "w": 278,
+     "h": 107,
+     "visibleWhen": {
+      "param": "Oil Sync",
+      "choice": "Sync"
+     }
+    },
+    {
+     "image": "oil_free_note.png",
+     "x": 983,
+     "y": 45,
+     "w": 278,
+     "h": 107,
+     "visibleWhen": {
+      "param": "Oil Sync",
+      "choice": "Free"
+     }
+    }
+   ],
+   "knobStyle": "oil",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "SULK",
+   "background": "bg_sulk.png",
+   "controls": [
+    {
+     "param": "Wet Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Sulk Time",
+     "widget": "knob"
+    },
+    {
+     "param": "Modify",
+     "widget": "knob"
+    },
+    {
+     "param": "Wet Ch",
+     "widget": "switch"
+    },
+    {
+     "param": "Loop Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Loop Length",
+     "widget": "knob"
+    },
+    {
+     "param": "Loop Mod",
+     "widget": "knob"
+    },
+    {
+     "param": "Loop Ch",
+     "widget": "switch"
+    },
+    {
+     "param": "Clock",
+     "widget": "knob"
+    },
+    {
+     "param": "Glue",
+     "widget": "knob"
+    },
+    {
+     "param": "Sulk Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Freeze",
+     "widget": "switch"
+    },
+    {
+     "param": "Sulk On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    "empty",
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_sulk.png",
+     "x": 335,
+     "y": 489,
+     "w": 934,
+     "h": 123,
+     "param": "Sulk On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "sulk",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "COLLAPSR",
+   "background": "bg_collapsr.png",
+   "controls": [
+    {
+     "param": "Star Filter",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Pitch 1",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Pitch 2",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Crush",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Lag",
+     "widget": "knob"
+    },
+    {
+     "param": "Multiply",
+     "widget": "knob"
+    },
+    {
+     "param": "Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Star Spread",
+     "widget": "knob"
+    },
+    {
+     "param": "Star Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Star Mix",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Collapsar On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    "empty",
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_collapsr_title.png",
+     "x": 655,
+     "y": 338,
+     "w": 614,
+     "h": 123,
+     "param": "Collapsar On",
+     "frames": 2
+    },
+    {
+     "image": "glow_collapsr_tubes.png",
+     "x": 335,
+     "y": 489,
+     "w": 934,
+     "h": 123,
+     "param": "Collapsar On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "collapsar",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "ECLIPSE",
+   "background": "bg_eclipse.png",
+   "controls": [
+    {
+     "param": "Dark Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Dark Ctrl 1",
+     "widget": "knob"
+    },
+    {
+     "param": "Dark Ctrl 2",
+     "widget": "knob"
+    },
+    {
+     "param": "Dark Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Light Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Light Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Light Depth",
+     "widget": "knob"
+    },
+    {
+     "param": "Light Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Dark Wet",
+     "widget": "knob"
+    },
+    {
+     "param": "Light Wet",
+     "widget": "knob"
+    },
+    {
+     "param": "Routing",
+     "widget": "switch"
+    },
+    {
+     "param": "Ecl Spread",
+     "widget": "knob"
+    },
+    {
+     "param": "Eclipse On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Ecl Dry",
+     "widget": "knob"
+    },
+    {
+     "param": "Ecl Hold",
+     "widget": "switch"
+    },
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_eclipse.png",
+     "x": 975,
+     "y": 489,
+     "w": 294,
+     "h": 123,
+     "param": "Eclipse On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "eclipse",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "RIG",
+   "background": "bg_rig.png",
+   "controls": [
+    {
+     "param": "Rig Amp",
+     "widget": "knob"
+    },
+    {
+     "param": "Rig Drive",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Rig Level",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "NAM HQ",
+     "widget": "switch"
+    },
+    {
+     "param": "Rig Cab",
+     "widget": "knob"
+    },
+    {
+     "param": "Low Cut",
+     "widget": "knob"
+    },
+    {
+     "param": "High Cut",
+     "widget": "knob"
+    },
+    {
+     "param": "Rig Position",
+     "widget": "switch"
+    },
+    {
+     "param": "Space IR",
+     "widget": "knob"
+    },
+    {
+     "param": "Space Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Space Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Space Pre",
+     "widget": "knob"
+    },
+    {
+     "param": "Rig On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Space On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_rig.png",
+     "x": 655,
+     "y": 489,
+     "w": 614,
+     "h": 123,
+     "param": "Rig On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "rig",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "OUTPUT",
+   "background": "bg_output.png",
+   "controls": [
+    {
+     "param": "Input",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Volume",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty"
+   ],
+   "knobStyle": "chrome",
+   "toggleStyle": "rocker"
+  }
+ ],
+ "knobStyles": {
+  "speck": {
+   "image": "knob_speck.png",
+   "frames": 64,
+   "size": 90,
+   "imageBi": "knob_speck_bi.png"
+  },
+  "prism": {
+   "image": "knob_prism.png",
+   "frames": 64,
+   "size": 90
+  },
+  "violet": {
+   "image": "knob_violet.png",
+   "frames": 64,
+   "size": 90,
+   "imageBi": "knob_violet_bi.png"
+  },
+  "quark": {
+   "image": "knob_quark.png",
+   "frames": 64,
+   "size": 90,
+   "imageBi": "knob_quark_bi.png"
+  },
+  "oil": {
+   "image": "knob_oil.png",
+   "frames": 64,
+   "size": 90
+  },
+  "sulk": {
+   "image": "knob_sulk.png",
+   "frames": 64,
+   "size": 90
+  },
+  "collapsar": {
+   "image": "knob_collapsar.png",
+   "frames": 64,
+   "size": 90,
+   "imageBi": "knob_collapsar_bi.png"
+  },
+  "eclipse": {
+   "image": "knob_eclipse.png",
+   "frames": 64,
+   "size": 90,
+   "imageBi": "knob_eclipse_bi.png"
+  },
+  "rig": {
+   "image": "knob_rig.png",
+   "frames": 64,
+   "size": 90
+  },
+  "chrome": {
+   "image": "knob_chrome.png",
+   "frames": 64,
+   "size": 90
+  }
+ },
+ "toggleStyles": {
+  "stomp": {
+   "on": "stomp_on.png",
+   "off": "stomp_off.png",
+   "width": 84,
+   "height": 84
+  },
+  "rocker": {
+   "on": "rocker_on.png",
+   "off": "rocker_off.png",
+   "width": 56,
+   "height": 80
+  }
+ }
+}
